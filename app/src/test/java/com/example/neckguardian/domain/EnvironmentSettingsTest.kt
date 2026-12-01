@@ -33,9 +33,21 @@ class EnvironmentSettingsTest {
         assertNull(TrainingEnvironment.REAL.modelAsset)
         assertNull(TrainingEnvironment.REAL.lightingAsset)
         for(environment in listOf(TrainingEnvironment.LAKE,TrainingEnvironment.FOREST,TrainingEnvironment.STUDY)) {
-            assertEquals("environments/${environment.id}-v6.glb",environment.modelAsset)
+            val expected="environments/${environment.id}-v7.glb"
+            assertEquals(expected,environment.modelAsset)
             assertEquals("environments/${environment.id}.png",environment.lightingAsset)
         }
+    }
+    @Test fun studyKeyDirectionMatchesItsBakedWindowOpenings() {
+        val pitch=Math.toRadians(TrainingEnvironment.STUDY.sunPitchDegrees.toDouble())
+        val yaw=Math.toRadians(TrainingEnvironment.STUDY.sunYawDegrees.toDouble())
+        val magnitude=kotlin.math.sqrt(18.0*18.0+22.0*22.0+35.0*35.0)
+        // Independent authored light ray: from (-18,22,-35) toward the origin.
+        assertEquals(18.0/magnitude,-kotlin.math.sin(yaw)*kotlin.math.cos(pitch),.00001)
+        assertEquals(-22.0/magnitude,kotlin.math.sin(pitch),.00001)
+        assertEquals(35.0/magnitude,-kotlin.math.cos(yaw)*kotlin.math.cos(pitch),.00001)
+        assertEquals(TrainingEnvironment.LAKE.sunPitchDegrees,TrainingEnvironment.FOREST.sunPitchDegrees,0f)
+        assertEquals(TrainingEnvironment.LAKE.sunYawDegrees,TrainingEnvironment.FOREST.sunYawDegrees,0f)
     }
     @Test fun speechDucksAndThenRestoresTheEnvironmentWithoutMutingIt() {
         assertEquals(1f,ambientGain(false),0f)

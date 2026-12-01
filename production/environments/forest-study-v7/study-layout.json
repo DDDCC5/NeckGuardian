@@ -1,0 +1,207 @@
+{
+  "theme": "study",
+  "assetSha256": "a54f127447742295507c5dac2dcb03d14b398e86589f487d4175236705c9193d",
+  "sourceSha256": "81c7e73329bd92fdac620b4c81d09d4038051264cd144201dd93d6ef0ff96ae1",
+  "instancedTriangles": 152948,
+  "meshInstances": 99,
+  "materialCount": 29,
+  "selectedPropAabbClear": true,
+  "mergedPropTriangleCorridorClear": true,
+  "corridor": {
+    "min": [
+      -0.8,
+      0.5,
+      -3.5
+    ],
+    "max": [
+      0.8,
+      2.2,
+      2.2
+    ]
+  },
+  "objects": [
+    {
+      "name": "OakBookshelf",
+      "min": [
+        -4.069999999552965,
+        4.768371586472142e-8,
+        -2.5850000001490114
+      ],
+      "max": [
+        -3.6300000011920925,
+        2.349999952316284,
+        -0.6149999998509885
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "WritingDesk",
+      "min": [
+        1.9,
+        -1.4305114759416426e-8,
+        -1.5499999880790711
+      ],
+      "max": [
+        3.9,
+        0.922000007390976,
+        -0.650000011920929
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "DeskChair",
+      "min": [
+        2.6150000035762786,
+        -2.980232227667301e-9,
+        0.07999998927116392
+      ],
+      "max": [
+        3.1849999964237212,
+        1.0199999904632568,
+        0.620000010728836
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "ReadingSofa",
+      "min": [
+        -1.9099999982118607,
+        -7.450580569168253e-10,
+        3.800000011920929
+      ],
+      "max": [
+        0.8099999982118606,
+        0.9571636074781418,
+        4.70500000089407
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "IndoorPlant",
+      "min": [
+        -4.173447102308273,
+        -2.980232227667301e-9,
+        -4.098965126276016
+      ],
+      "max": [
+        -3.4100096225738525,
+        1.1453431844711304,
+        -3.2025603532791136
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "IndoorPlant",
+      "min": [
+        3.42171311378479,
+        -2.980232227667301e-9,
+        -4.107721734046936
+      ],
+      "max": [
+        4.149468213319778,
+        1.074449896812439,
+        -3.3429069399833677
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "PleatedLinenCurtain_Left",
+      "min": [
+        -3.4249999964237214,
+        0.12699998378753663,
+        -4.736999998390675
+      ],
+      "max": [
+        -2.855000003576279,
+        2.875000009536743,
+        -4.643000001609326
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "PleatedLinenCurtain_Right",
+      "min": [
+        2.855000003576279,
+        0.12699998378753663,
+        -4.736999998390675
+      ],
+      "max": [
+        3.4249999964237214,
+        2.875000009536743,
+        -4.643000001609326
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "OakWallPlinth",
+      "min": [
+        -4.577500000186265,
+        -0.005500001490116119,
+        -4.8250000953674315
+      ],
+      "max": [
+        -4.552499999813736,
+        0.06950000149011612,
+        5.225000095367432
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "OakWallPlinth",
+      "min": [
+        4.552499999813736,
+        -0.005500001490116119,
+        -4.8250000953674315
+      ],
+      "max": [
+        4.577500000186265,
+        0.06950000149011612,
+        5.225000095367432
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "OakRearPlinth",
+      "min": [
+        -4.574999809265137,
+        -0.005500001490116119,
+        5.252499999813735
+      ],
+      "max": [
+        4.574999809265137,
+        0.06950000149011612,
+        5.277500000186264
+      ],
+      "intersectsCorridor": false
+    },
+    {
+      "name": "BotanicalWallArt",
+      "min": [
+        -1.1705000001862644,
+        1.3444999998137355,
+        5.2094999999254945
+      ],
+      "max": [
+        0.07050000018626446,
+        2.1555000001862643,
+        5.244500000074506
+      ],
+      "intersectsCorridor": false
+    }
+  ],
+  "merged": [
+    {
+      "name": "WindowGardenDistance_Leaves",
+      "triangleCorridorIntersections": 0
+    },
+    {
+      "name": "WindowGardenDistance_Trunks",
+      "triangleCorridorIntersections": 0
+    }
+  ],
+  "nativeVerified": false,
+  "limitations": [
+    "Source geometry checks, not native collision or placement proof.",
+    "No headset visual, comfort, draw-call or FPS acceptance."
+  ]
+}

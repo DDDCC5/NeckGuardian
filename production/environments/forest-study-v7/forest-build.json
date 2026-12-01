@@ -1,0 +1,44 @@
+{
+  "theme": "forest",
+  "source": "production/environments/v6/forest-v6.glb",
+  "sourceSha256": "b8b08636246746325bb0485482a373c453ebb7c969dfd5209c612d22078eb002",
+  "units": "meters",
+  "eye": [
+    0,
+    1.25,
+    1.8
+  ],
+  "sunPosition": [
+    -20,
+    35,
+    -25
+  ],
+  "addedCanopyLayers": 6,
+  "nearRightTreeClearanceOffsetMeters": 0.25,
+  "distantTrees": 32,
+  "shadowBake": {
+    "static": true,
+    "sourceTriangles": 423582,
+    "size": [
+      4096,
+      4096
+    ],
+    "bounds": {
+      "minX": -12,
+      "minZ": -16,
+      "width": 24,
+      "depth": 24,
+      "size": 4096,
+      "ground": -0.06
+    }
+  },
+  "changes": [
+    "Fuller near canopy, 28% wider opaque leaf silhouettes, fresh surface texture and restrained tint variation",
+    "Moss/earth textured continuous ground and feathered natural dirt path",
+    "Geometry-projected static leaf shadows and root contact shade",
+    "Merged true leaf litter, curved grass and individually modeled distant leaves"
+  ],
+  "nativeVerified": false,
+  "paidTripoTasks": 0,
+  "sha256": "acb7d15957ce8484b821160858fc2fb8605702e7e8746edfcf47dc2ab6271b47"
+}

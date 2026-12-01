@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "tool": "built-in image_gen.imagegen",
+  "kind": "art-direction-concept-not-runtime-render",
+  "modelIntegration": false,
+  "paidTripoTasks": 0,
+  "assets": [
+    {
+      "file": "forest-concept.png",
+      "reference": "production/environments/v6/forest-preview.png",
+      "prompt": "Use case: stylized-concept. Create an upgraded warm semi-realistic 3D wellness VR environment CONCEPT illustration based on the supplied ACTUAL forest scene screenshot. Input is a composition/layout reference, not a result to pass as native rendering. Preserve seated eye-height first-person view, open central clearing, the gently winding path receding from bottom center, large existing trees framing left/right, distant trees, and the tiny paper airplane and a few tiny golden stars suspended in the unobstructed central flight corridor. Preserve their relative role and keep scenery out of that corridor. Improve to a beautiful calm early-morning woodland: organic rounded-pointed broadleaf foliage with translucent sunlit edges and botanical shapes, varied canopy heights and gaps, natural branching bark, richer but restrained layers of ferns, short grass, leaf litter, moss and exposed soil clustered at roots/side banks. Path should have soft irregular earth edges, not a clean cream ribbon. Warm slanting morning sun through left canopy, soft dappled leaf shadows on the path and ground, believable contact shadow under trunks; blue-green atmospheric layering and faint distance haze behind farther trees. Soft blue glimpses of sky through canopy, gentle warm sage/olive palette, clean high-quality PBR wood/bark/leaf detail, natural restful semi-realistic aesthetic consistent with a warm oak lakeside wellness scene. No magical fantasy mushrooms, giant flowers, clutter, people, dense opaque fog, dramatic volumetric beams, text, labels or UI. Do not replace this with an unrelated forest photo or extreme photoreal cinematic scene; it is an achievable polished 3D art-direction target. Landscape 16:9.",
+      "sha256": "84870ea93df81e995bdb2ed97e030940fe6fc252879437c791193e33ad154014",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "referenceSha256": "60d967b5a6e0197aa0b13d93b6b4c19b3f1dc17284bd77c7b180ae7ed1fb4fa7"
+    },
+    {
+      "file": "study-concept.png",
+      "reference": "production/environments/v6/study-preview.png",
+      "prompt": "Use case: stylized-concept. Create an upgraded warm semi-realistic 3D wellness VR study-room CONCEPT illustration based on the supplied ACTUAL room screenshot. Input is a composition/layout reference, not a result to pass as native rendering. Preserve the seated eye-height first-person camera, left wooden bookshelf full of muted books, wide framed window on the front wall with outdoor green hills/trees, right wooden writing desk, two side potted plants, and a clear unobstructed central floor/flight area with the original small paper airplane and a few tiny golden stars in front of the window. Keep furniture outside the central flight corridor. Upgrade the existing spare room into a refined warm sunny reading study: natural honey oak woodgrain and softly rounded furniture edges, books of varied thickness/heights with subtle texture but no readable titles, cream limewash/plaster wall, elegant matte ceramic plant pots with convincing individual botanical leaves, warm oak plank floor with restrained variation and tiny seams, narrow soft ivory linen curtains gathered only at window sides (do not block view), a small closed notebook and plain ceramic cup grouped at the outer right desk corner. Add gentle morning sunlight entering through the window from upper-left, soft window-frame shadows stretching onto the floor and desk, believable contact shadows at bookshelves/table legs/plants, soft bounced light and calm luminous interior. Window outside becomes a layered softly hazy leafy garden and low distant hills, natural blue morning sky. Consistent warm sage/cream/wood palette with the approved semi-realistic lakeside environment. Clean cozy and spacious, not luxurious, no clutter, no extra central chair or furniture, no people, no candles, no bright lamps, no graphic UI/text, no dramatic god rays. Achievable polished 3D art-direction target rather than an unrelated luxury interior photograph. Landscape 16:9.",
+      "sha256": "e5e169330bb74da9f87c6570da0daa0404918efb7a7615163104aa98f64f07b8",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "referenceSha256": "7b65622f198b0f6dd0883ff5e63b90273b4660db08d44155a6f4a2799c34ec18"
+    }
+  ]
+}

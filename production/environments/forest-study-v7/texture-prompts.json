@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "tool": "built-in image_gen.imagegen",
+  "kind": "production-albedo-textures",
+  "assets": [
+    {
+      "file": "textures/forest-floor-albedo.png",
+      "prompt": "Asset type: seamless PBR diffuse albedo texture for an actual 3D tranquil morning forest floor. Square flat orthographic top-down ground surface scan, evenly lit, no perspective or horizon, no cast shadows. Natural soft mixed moss, fine short sparse grass, olive green and warm dark brown crumbly soil with tiny dry leaf fragments, low-contrast organic mottling, damp earthy but not muddy, detailed and believable, calm semi-realistic wellness environment. No giant plants, no fern fronds, no large stones, no flowers, no distinct path, no long bright grass blades, no graphic tiling grid, no text. Edge-to-edge seamless tile, 2048 square desired. Restrained sage/olive/ochre, no neon lime, no baked directional light. This is a reusable MATERIAL texture, not a scenic illustration.",
+      "actualDimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "c94b7700094298c8b9319a6eabe61f1b5e490ccd82664b8125fb10f920fe648f"
+    },
+    {
+      "file": "textures/woodland-earth-albedo.png",
+      "prompt": "Create a seamless square PBR diffuse ALBEDO material texture of a softly worn woodland walking path: warm taupe/brown compact fine earth, minute sandy grit, tiny weathered pebbles and sparse tiny dry leaf flakes. Orthographic straight-down surface scan, even neutral diffuse lighting, no perspective, no path edges, no grass or green moss, no large stones, no ruts, no tire marks, no cast shadows, no bright patches, no vignette, no text. Calm gentle natural material for a semi-realistic 3D wellness forest, fine realistic low-contrast detail, moderate warm desaturated earth brown. Tileable all edges, desired 2048 square.",
+      "actualDimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "c9e8ceb6f49bf7aec9e52e4d7364d02042c713106dde65735ca31e66b6cd014e"
+    },
+    {
+      "file": "textures/ivory-linen-albedo.png",
+      "prompt": "Asset type: seamless PBR base-color texture for soft ivory linen curtains and woven upholstery in a calm sunny 3D study room. Flat orthographic macro material scan, evenly lit ALBEDO ONLY. Fine natural flax cross-weave, small uneven fibers, warm off-white/cream with extremely subtle beige yarn variation, matte refined fabric. Tileable edge-to-edge square, 2048 desired. No folds, shadows, drapery, seams, hems, objects, text, perspective or vignette. This must read as clean soft linen, not burlap, coarse canvas, plaid or knitted wool. Restrained low contrast, warm wellness palette, no plastic shine.",
+      "actualDimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "4c3aa065f3181176bd4dba735bb4b02fea11fc8fc03cd733f768d23644892815"
+    },
+    {
+      "file": "textures/fresh-leaf-albedo.png",
+      "prompt": "Asset type: opaque PBR leaf-surface albedo for existing silhouette-cut 3D leaves. Square full-bleed rectangle entirely filled with a gently lit sage/olive-green broadleaf surface, a fine pale central vein running vertically through x=50% from bottom to top and delicate natural branching veins. Warm fresh medium-light olive green, small organic tonal variation, matte. The existing 3D MESH supplies the pointed oval leaf outline, so DO NOT draw a leaf outline, DO NOT place a leaf on a background: every pixel edge-to-edge must remain green leaf surface. No black, no dark surrounding corners, no transparency, no silhouette, no drop shadow, no directional sunlight, no text, no insect holes, no dew. Flat neutral albedo scan, natural understated botanical detail for a tranquil morning 3D woodland. Desired 2048 square.",
+      "actualDimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "db17d211d0fd9b5babf4dd6bb6c172632efca55e8cadf2a706a087e2852c9b06"
+    }
+  ],
+  "reused": [
+    "production/environments/lake-v7/textures/honey-oak-albedo.png",
+    "production/environments/lake-v7/textures/morning-sky.png"
+  ],
+  "paidTripoTasks": 0
+}

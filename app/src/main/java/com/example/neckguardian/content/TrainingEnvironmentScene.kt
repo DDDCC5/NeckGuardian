@@ -14,11 +14,11 @@ internal class TrainingEnvironmentScene(val entity:Entity,private val resources:
 
 internal suspend fun createTrainingEnvironment(environment:TrainingEnvironment,owner:Entity):TrainingEnvironmentScene? {
     val asset=environment.modelAsset?:return null
-    return loadEnvironmentScene(asset,requireNotNull(environment.lightingAsset),owner)
+    return loadEnvironmentScene(asset,requireNotNull(environment.lightingAsset),owner,environment)
 }
 
 /** Meter-scale authored scene. Unlike a distant panorama, never follow head translation. */
-private suspend fun loadEnvironmentScene(asset:String,lightingAsset:String,owner:Entity):TrainingEnvironmentScene {
+private suspend fun loadEnvironmentScene(asset:String,lightingAsset:String,owner:Entity,environment:TrainingEnvironment):TrainingEnvironmentScene {
     val resources=mutableListOf<Resource>()
     var scene:Entity?=null
     try {
@@ -30,13 +30,13 @@ private suspend fun loadEnvironmentScene(asset:String,lightingAsset:String,owner
         }
         scene.components.set(StageEnvironmentLightingComponent(ImageBasedLightSource.Single(ibl),8f,Quat()))
         // One warm key light restores modeled surfaces; IBL remains the ambient baseline.
-        // Local -Z is the ray direction: authored sun=(-20,35,-25), toward the origin.
+        // Local -Z is the ray direction; study uses its lower authored window-light angle.
         val daylight=Entity()
         daylight.components.set(DirectionalLightComponent(Color4(1f,.93f,.80f,1f),2000f,false))
-        daylight.transform().setEulerAngles(EulerAngles(pitch=-48f,yaw=-141.34f))
+        daylight.transform().setEulerAngles(EulerAngles(pitch=environment.sunPitchDegrees,yaw=environment.sunYawDegrees))
         scene.addChild(daylight)
         owner.addChild(scene)
-        android.util.Log.i("NeckGuardian","Environment geometry loaded: asset=$asset, bounds=${scene.getVisualBounds(owner)}, ibl=${ibl.valid}")
+        android.util.Log.i("NeckGuardian","Environment geometry loaded: asset=$asset, bounds=${scene.getVisualBounds(owner)}, ibl=${ibl.valid}, sunPitch=${environment.sunPitchDegrees}, sunYaw=${environment.sunYawDegrees}")
         return TrainingEnvironmentScene(scene,resources)
     } catch(failure:Throwable) {
         scene?.destroy()

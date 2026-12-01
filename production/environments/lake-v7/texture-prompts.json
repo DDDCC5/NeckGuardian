@@ -1,0 +1,17 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "mode": "generate",
+  "transparent_background": false,
+  "assets": [
+    {
+      "file": "textures/honey-oak-albedo.png",
+      "actualDimensions": [1254,1254],
+      "prompt": "Use case: photorealistic-natural. Asset type: seamless PBR base-color material texture for the actual 3D wooden lakeside platform in NeckGuardian. Generate a square 2048x2048 texture of clean warm honey-oak wood, subtle fine grain running horizontally left-to-right, lightly weathered smooth matte finish, restrained warm tan/golden brown with natural fine growth-line variation and a few tiny faint knots. Flat orthographic surface scan, evenly lit diffuse ALBEDO ONLY. Edge-to-edge continuous wood grain, tileable on all edges. No plank boundaries, no gaps, no objects, no perspective, no text, no bevel, no cast shadows, no bright reflection, no dark vignette, no baked directional light. Gentle premium semi-realistic wellness environment, avoid orange saturation and graphic/cartoon grain."
+    },
+    {
+      "file": "textures/morning-sky.png",
+      "actualDimensions": [1774,887],
+      "prompt": "Use case: photorealistic-natural. Asset type: equirectangular sky-only environment texture for a distant 3D sky dome. Wide 2:1 full 360 degree lat-long projection, seamless left/right, zenith at top and nadir at bottom. Gentle clean morning blue sky, soft small wispy cream clouds, warm dawn haze close to the horizon and pale blue higher up. Sun outside texture or diffuse only, no hard solar disk. Realistic restrained pastel blue and warm ivory. Top half is overhead sky; middle horizontal line is pale horizon; bottom half is smooth pale atmospheric blue without ground. No land, trees, hills, lake, people, buildings, text or logos. This is only sky behind actual 3D terrain, not a panorama of a whole environment. Natural light and calm wellness mood, very high detail, no heavy clouds or dramatic contrast."
+    }
+  ]
+}

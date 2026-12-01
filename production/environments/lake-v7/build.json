@@ -1,0 +1,56 @@
+{
+  "theme": "lake",
+  "units": "meters",
+  "eye": [
+    0,
+    1.25,
+    1.8
+  ],
+  "forward": "-Z",
+  "source": "production/environments/v6/lake-v6.glb",
+  "sourceSha256": "475d58cebd36c7265392a8a92a1b7f108e8259d4813a211029e118e9e1de9991",
+  "approvedConcept": "../v7-concept/lake-warm-semi-realistic-v7-concept.png",
+  "changes": [
+    "AI-produced oak albedo and sky-only dome texture",
+    "Geometry-projected static canopy/rail shadows baked into deck albedo",
+    "Tinted shoreline and merged individual-leaf distant trees",
+    "Non-metallic quiet teal water; original normal/tangent geometry retained"
+  ],
+  "shadowBake": {
+    "projectedTriangles": 16791,
+    "direction": [
+      20,
+      -35,
+      25
+    ],
+    "resolution": [
+      2048,
+      2048
+    ],
+    "static": true
+  },
+  "farTreeCount": 315,
+  "paidGeneration": false,
+  "nativeVerified": false,
+  "originalTrainingAssetsUnchanged": true,
+  "limitations": [
+    "Browser lighting is a sample, not native visual acceptance.",
+    "No native fog, live shadows, planar reflection or wave animation implemented in this asset.",
+    "Distant vegetation uses actual small pointed leaf geometry, not billboard or canopy blobs."
+  ],
+  "sha256": "bd7f3a924039f260f4e3b152f872a85d10449264803590396c04c947c3cfff3e",
+  "textures": [
+    {
+      "name": "honey-oak-albedo.png",
+      "sha256": "d997d3a7a47acc8d272d132074f45069084b4f6de8ae64d7e3366d2641b2ed89"
+    },
+    {
+      "name": "morning-sky.png",
+      "sha256": "0b19b8d7f16bc28336924ee06cc20fb30dfa3110d2ed82c91110adad27038291"
+    },
+    {
+      "name": "deck-baked-albedo.png",
+      "sha256": "6f29eea95f1a56b268792adc2b659bb3fef7292ff04ba07a7b51c638225cbdc6"
+    }
+  ]
+}

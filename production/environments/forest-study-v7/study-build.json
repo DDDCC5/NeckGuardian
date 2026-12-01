@@ -1,0 +1,37 @@
+{
+  "theme": "study",
+  "source": "production/environments/v6/study-v6.glb",
+  "sourceSha256": "81c7e73329bd92fdac620b4c81d09d4038051264cd144201dd93d6ef0ff96ae1",
+  "units": "meters",
+  "eye": [
+    0,
+    1.25,
+    1.8
+  ],
+  "sunPosition": [
+    -18,
+    22,
+    -35
+  ],
+  "gardenMaxZ": -4.95,
+  "bookCount": 59,
+  "plantLeaves": 35,
+  "windowShadow": {
+    "static": true,
+    "resolution": [
+      4096,
+      4096
+    ],
+    "openings": 6
+  },
+  "changes": [
+    "Warm oak UVs and rounded furniture edges",
+    "Staggered oak floor with baked window light/contact shade",
+    "Batched visible book pages, cover shells and spine bands",
+    "Pleated linen curtains, connected botanical leaves, ceramic cup and plinths",
+    "Modeled outdoor leaf trees and cloud sky"
+  ],
+  "nativeVerified": false,
+  "paidTripoTasks": 0,
+  "sha256": "a54f127447742295507c5dac2dcb03d14b398e86589f487d4175236705c9193d"
+}

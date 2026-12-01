@@ -9,7 +9,7 @@ if(bytes.readUInt32LE(0)!==0x46546c67||bytes.readUInt32LE(4)!==2)throw Error('No
 const doc=JSON.parse(bytes.subarray(20,20+bytes.readUInt32LE(12)).toString('utf8'));
 let bin;
 for(let offset=12;offset<bytes.length;){const length=bytes.readUInt32LE(offset);if(bytes.readUInt32LE(offset+4)===0x004e4942)bin=bytes.subarray(offset+8,offset+8+length);offset+=8+length;}
-const report=await validator.validateBytes(new Uint8Array(bytes),{uri:path.basename(source),maxIssues:100});
+const report=await validator.validateBytes(new Uint8Array(bytes),{uri:path.basename(source),maxIssues:10000});
 let triangles=0,vertices=0;const modes=[];
 for(const mesh of doc.meshes??[])for(const primitive of mesh.primitives){const mode=primitive.mode??4;const count=doc.accessors[primitive.indices??primitive.attributes.POSITION].count;vertices+=doc.accessors[primitive.attributes.POSITION].count;if(mode===4)triangles+=count/3;else if(mode===5||mode===6)triangles+=Math.max(0,count-2);modes.push(mode);}
 function imageSize(b){

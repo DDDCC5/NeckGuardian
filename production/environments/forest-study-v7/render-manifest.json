@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "kind": "actual-exported-GLB-browser-render",
+  "nativeVerified": false,
+  "frames": [
+    {
+      "file": "forest-left.png",
+      "sha256": "5a736eab1ca2dc28770defb1c4217063f40ab46818d69d82916992a18910bcdf",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "acb7d15957ce8484b821160858fc2fb8605702e7e8746edfcf47dc2ab6271b47"
+    },
+    {
+      "file": "forest-overview.png",
+      "sha256": "ac93083b0c0146069bd7c4f8f0de3d0a6495de63cab69f644a68d86e472f1032",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "acb7d15957ce8484b821160858fc2fb8605702e7e8746edfcf47dc2ab6271b47"
+    },
+    {
+      "file": "forest-rear.png",
+      "sha256": "e90e4bf0eb47154045dda12c0590c29175706327ca1a6400617d80e5d7f770a6",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "acb7d15957ce8484b821160858fc2fb8605702e7e8746edfcf47dc2ab6271b47"
+    },
+    {
+      "file": "forest-seated.png",
+      "sha256": "744cbb869f120be7cb374e496e4dfc00424be6b43f03fa9c6c9c9a3c55ac015e",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "acb7d15957ce8484b821160858fc2fb8605702e7e8746edfcf47dc2ab6271b47"
+    },
+    {
+      "file": "study-left.png",
+      "sha256": "627fe6e316b856459f256908807208e9e454dcd4cec5e3c97b05e2a1670431fa",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "a54f127447742295507c5dac2dcb03d14b398e86589f487d4175236705c9193d"
+    },
+    {
+      "file": "study-overview.png",
+      "sha256": "2f6f7e23e581ee706985876eec6e222a855054bee27efc30363288a9ece4b2e1",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "a54f127447742295507c5dac2dcb03d14b398e86589f487d4175236705c9193d"
+    },
+    {
+      "file": "study-rear.png",
+      "sha256": "b4152900b040b027f0fa58639dc5dbd6502f074077f7d602e509940adc9832dd",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "a54f127447742295507c5dac2dcb03d14b398e86589f487d4175236705c9193d"
+    },
+    {
+      "file": "study-right.png",
+      "sha256": "69282135eac4881e013e3233da38a623143cc67c3e9df963afdee34a32244f82",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "a54f127447742295507c5dac2dcb03d14b398e86589f487d4175236705c9193d"
+    },
+    {
+      "file": "study-seated.png",
+      "sha256": "0416598becbd27e9dc2ca648f56580d0e7a1c964e17cc413c0a408451099b249",
+      "dimensions": [
+        1414,
+        795
+      ],
+      "modelSha256": "a54f127447742295507c5dac2dcb03d14b398e86589f487d4175236705c9193d"
+    }
+  ],
+  "previewChecks": {
+    "revisionPreservesOverview": true,
+    "hudRemainsHiddenOffSeatedAfterToggle": true
+  }
+}

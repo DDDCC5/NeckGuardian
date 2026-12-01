@@ -1,0 +1,29 @@
+{
+  "status": "concept_ready_pending_user_review",
+  "date": "2026-12-01",
+  "method": "built-in image_gen edit with v6 actual browser render as composition reference",
+  "reference": "production/environments/v6/lake-preview.png",
+  "output": "lake-warm-semi-realistic-v7-concept.png",
+  "sha256": "21bb284f9261585eb8131b80c06b903c70b84bd0510b57cca88913c49f7ee38c",
+  "isHeadsetScreenshot": false,
+  "isRuntimeModel": false,
+  "appChanged": false,
+  "newPaidTripoTasks": 0,
+  "reviewNotes": [
+    "Preserves deck, side rails, central lake and small airplane as composition roles.",
+    "Aspirational light, shadow, water and vegetation qualities require native implementation and performance validation.",
+    "Generated star layout is illustrative; existing plane/star assets, spawn rules and scoring are authoritative and must not be inferred from the illustration."
+  ],
+  "promptSummary": "Preserve seated camera and deck/rail/tree framing; warm gentle semi-realistic game environment; warm morning light and soft fill, restrained lake ripples/reflections, believable shoreline grasses/earth/stones, natural oval leaves, layered distant hills/light mist; broad uncluttered training corridor; no people/animals/boats/buildings/extra UI. Treat output solely as art-direction concept.",
+  "referenceSha256": "a4dc8e6d0e93da6793b4a62efaef1f29682a6acd9f429ee05be2c867fecf4c02",
+  "promptFile": "generation-prompt.txt",
+  "previewVerification": {
+    "sideBySide": "inspected in browser",
+    "overlayMode": "toggled and inspected",
+    "sliderKeyboardEndpoints": [
+      0,
+      100
+    ],
+    "defaultRestored": "side by side"
+  }
+}
